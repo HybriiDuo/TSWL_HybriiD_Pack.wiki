@@ -2,7 +2,7 @@
 
 ## Instrucciones para la instalación:
 
-Para instalar **con el cliente de Steam** de The Secret World Legends, **copiar** el contenido de la carpeta flash en:
+Para instalar **con el cliente de Steam** de The Secret World Legends, **copiar** el contenido de dentro de la carpeta flash en:
 
 `"SteamLibrary\steamapps\common\Secret World Legends\Data\Gui\Custom\Flash"`
 
@@ -22,7 +22,7 @@ Espero que os sea de ayuda!
 
 ## Instructions for installation:
 
-To install **with the Steam client** of The Secret World Legends, copy the contents of the flash folder in:
+To install **with the Steam client** of The Secret World Legends, copy the contents inside of the flash folder to:
 
 `"SteamLibrary\Steamapps\common\Legends of the Secret World\Data\Gui\Custom\Flash"`
 
