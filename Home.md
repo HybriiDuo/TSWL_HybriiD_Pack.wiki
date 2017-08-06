@@ -2,7 +2,7 @@
 
 ***
 
-##  [Instalación | Installation ](https://github.com/HybriiDuo/TSWL_PLUGIN_PACK/wiki/Instalacion-%7C-Installation)
+##  [Instalación | Installation ](https://github.com/HybriiDuo/TSWL_HybriiD_Pack/wiki/Instalacion-%7C-Installation)
 
 ***
 
